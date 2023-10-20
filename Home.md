@@ -4,12 +4,13 @@ margin box | border box | padding box | content box
 ### 标准盒模型 ### 
 元素的总宽度 = 左外边距 + 左边框 + 左内边距 + width + 右内边距 + 右边框 + 右外边距 
 ### 替代（IE）盒模型 ###
-元素的总宽度 就是 width，width就包含了整个盒子 
-### 修改盒子模型 ### 
-box-sizing: content-box(标准盒模型) | border-box（替代盒模型） 
-## border ## 
-border 是 border-width border-style border-color 三者的简写 
-+ border-width 
+元素的总宽度 就是 width，width就包含了整个盒子
+### 修改盒子模型 ###
+box-sizing: content-box(标准盒模型) | border-box（替代盒模型）
+## border属性 ##
+[csdn中部分属性的详解](https://blog.csdn.net/VickyTsai/article/details/103231911)  
+border 是 border-width border-style border-color 三者的简写
++ border-width
   + border-top-width
   + border-right-width
   + border-bootom-width
@@ -19,14 +20,14 @@ border 是 border-width border-style border-color 三者的简写
   + border-right-style
   + border-bottom-style
   + border-left-style
-  属性的具体值： none | hidden | dotted | soild | double | ... 
+  属性的具体值： none | hidden | dotted | soild | double | ...
 + border-color
   + border-top-color
   + border-right-color
   + border-bottom-color
   + border-left-color
-+ border-top 
-+ border-right 
++ border-top
++ border-right
 + border-bottom
 + border-left
 
