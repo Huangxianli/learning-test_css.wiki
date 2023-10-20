@@ -7,5 +7,28 @@ margin box | border box | padding box | content box
 元素的总宽度 就是 width，width就包含了整个盒子 
 ### 修改盒子模型 ### 
 box-sizing: content-box(标准盒模型) | border-box（替代盒模型） 
+## border ## 
+border 是 border-width border-style border-color 三者的简写 
++ border-width 
+  + border-top-width
+  + border-right-width
+  + border-bootom-width
+  + border-left-width
++ border-style
+  + border-top-style
+  + border-right-style
+  + border-bottom-style
+  + border-left-style
+  属性的具体值： none | hidden | dotted | soild | double | ... 
++ border-color
+  + border-top-color
+  + border-right-color
+  + border-bottom-color
+  + border-left-color
++ border-top 
++ border-right 
++ border-bottom
++ border-left
+
 
 
